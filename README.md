@@ -1,5 +1,3 @@
-- 👋 Hi, I’m @Renne-Batista-O
-- 👀 I'm mainly interested in programming and mathematics.
-- 📘 I'm currently learning JavaScript, Typescript and Java.
-- 😄 Pronouns: He/Him.
-- 🌎 I'm Brazilian (and I speak Portuguese).
+- 🤖 Programming robots for the FIRST Robotics Competition on team **Robossauros #9614**.
+- ☕ Leveling up my Java and WPILib skills.
+- 🧮 I love math and solving problems with code.
